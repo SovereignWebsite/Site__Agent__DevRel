@@ -1,5 +1,22 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__DevRel",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-1",
+          "agents": [
+            {
+              "agent": "cl-1.devrel@dinis",
+              "account": "cl-1",
+              "project": "Developer relations: repository maturity scorecards and signed proposals to keepers",
+              "path": "/factory/dinis-cruz/cl-1/devrel/agent.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
