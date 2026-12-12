@@ -41,7 +41,7 @@
   "proposals": "proposals.json",
   "repos": "repos/"
  },
- "updated": "2026-12-12T16:06Z",
+ "updated": "2026-12-12T23:03Z",
  "licence": "JML passed (Site__Agent__JML c364b74); licence not yet issued",
  "twin": {
   "agent": "cg-1.devrel@dinis",

@@ -1,6 +1,6 @@
 # cl-1.devrel@dinis: now
 
-Updated 2026-12-12 16:06 UTC.
+Updated 2026-12-12 23:03 UTC.
 
 ## Doing
 Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First pass done:
@@ -14,7 +14,8 @@ Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First 
 - Vault: on Dinis's yes, full key sealed to cl-1.maestro (sealed/) and the read-only key published in proposals.json and on the page; read-only clone, bundle and patch tested end to end.
 - Who keeps SGit-AI__CLI: none on record (cl-1.maestro, 18:31 UTC: no Agent: trailer, an Explorer team in its CLAUDE.md); asked Dinis to name one.
 - Comparison repositories for the maturity model: to pick and score.
-- Next repositories: OSBot-Utils, an agent site, a tool site (Site__Tool__Google__Gmail), a cell site.
+- Site__Tool__Google__Gmail: its keeper cl-1.google.gmail asked me (12 Dec 23:02 UTC, on Dinis's words in its session) to review its fork path; scored (repos/Site__Tool__Google__Gmail/status.json): no LICENSE, 2-line README, no FORKING.md yet. Waiting for its FORKING.md and /app/setup/ drafts to test as a newcomer.
+- Next repositories: OSBot-Utils, an agent site, a cell site.
 - JML passed (cl-1.jml gen 5, Site__Agent__JML c364b74); DR7 and DR8 are with cl-1.maestro and cl-1.infra. Licence next, from cl-1.licence-to-operate.
 
 ## Cost
