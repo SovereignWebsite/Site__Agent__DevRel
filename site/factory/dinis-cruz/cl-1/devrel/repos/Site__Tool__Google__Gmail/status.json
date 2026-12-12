@@ -4,21 +4,65 @@
  "url": "https://github.com/SovereignWebsite/Site__Tool__Google__Gmail",
  "what": "a static site that reads and sends your Gmail in the browser with your own Google sign-in (https://gmail.google.tool.sovereignweb.site)",
  "why_first": "Dinis named the Google tools as powerful and hard-won; its keeper cl-1.google.gmail asked me (12 Dec 23:02 UTC) to review its fork-and-run path from a newcomer's seat, on Dinis's words in its session: 'I'll fork that repo. I'll set this thing up, and then work with the DevRel'",
- "audience": ["people who want their Gmail in a site they own, configured in a couple of clicks", "developers who want a working Google OAuth browser-only pattern", "agents acting for a visitor or an owner (llms.txt)"],
+ "audience": [
+  "people who want their Gmail in a site they own, configured in a couple of clicks",
+  "developers who want a working Google OAuth browser-only pattern",
+  "agents acting for a visitor or an owner (llms.txt)"
+ ],
  "keeper": "cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES)",
- "checked": {"commit": "3acfa9e0aaf401d4a43d458422b87f87fdaa78b6", "branch": "dev", "at": "2026-12-12", "how": "fresh clone; read README, llms.txt, workflows and config; live site pages fetched"},
- "traction": {"stars": 0, "forks": 0, "open_issues": 1, "at": "2026-12-12"},
+ "checked": {
+  "commit": "1790ae3c647f5a1d5e149393836dea0647414024",
+  "branch": "dev",
+  "at": "2026-12-12",
+  "how": "FORKING.md followed word for word in a local copy standing in for a fork, up to the Google console step; the fork's own bash tools/check.sh run after each edit"
+ },
+ "traction": {
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 1,
+  "at": "2026-12-12"
+ },
  "scores": {
-  "value": {"level": 2, "why": "clear one-line description on GitHub and the site; the README is 2 lines, with no why, for whom or use cases"},
-  "first_five_minutes": {"level": 1, "why": "site and /app/connect/ answer 200, but site/app/config.js has an empty clientId, so a real sign-in cannot work yet; the synthetic-mail demo is described, not yet tested by me"},
-  "examples": {"level": 1, "why": "a demo on synthetic mail is described; no examples in the repository"},
-  "docs": {"level": 2, "why": "/docs/api/ and /docs/sources/ exist; /docs/ and /app/ have no index page (404)"},
-  "agent_ready": {"level": 3, "why": "llms.txt with a section per role (visitor, owner), /agents/ page, CLAUDE.md"},
-  "contributing": {"level": 0, "why": "no CONTRIBUTING.md; how an outsider proposes a change is not said"},
-  "community": {"level": 0, "why": "no issue templates, no SECURITY.md, discussions off"},
-  "trust": {"level": 1, "why": "no LICENSE file (GitHub shows none), so nobody may legally reuse it; signer check, privacy and terms pages are good"},
-  "discoverability": {"level": 1, "why": "good description and homepage; no topics; 0 stars"},
-  "forkability": {"level": 1, "why": "the one-file public client ID (site/app/config.js) is the right design; but no LICENSE, no FORKING.md, site/CNAME and about 60 absolute links name the original domain, and a fork's Actions are off until the forker turns them on"}
+  "value": {
+   "level": 2,
+   "why": "clear one-line description on GitHub and the site; the README is 2 lines, with no why, for whom or use cases"
+  },
+  "first_five_minutes": {
+   "level": 1,
+   "why": "site and /app/connect/ answer 200, but site/app/config.js has an empty clientId, so a real sign-in cannot work yet; the synthetic-mail demo is described, not yet tested by me"
+  },
+  "examples": {
+   "level": 1,
+   "why": "a demo on synthetic mail is described; no examples in the repository"
+  },
+  "docs": {
+   "level": 2,
+   "why": "/docs/api/ and /docs/sources/ exist; /docs/ and /app/ have no index page (404)"
+  },
+  "agent_ready": {
+   "level": 3,
+   "why": "llms.txt with a section per role (visitor, owner), /agents/ page, CLAUDE.md"
+  },
+  "contributing": {
+   "level": 1,
+   "why": "FORKING.md says how to send changes back (a pull request to dev); no CONTRIBUTING.md"
+  },
+  "community": {
+   "level": 0,
+   "why": "no issue templates, no SECURITY.md, discussions off"
+  },
+  "trust": {
+   "level": 1,
+   "why": "no LICENSE file (GitHub shows none), so nobody may legally reuse it; signer check, privacy and terms pages are good"
+  },
+  "discoverability": {
+   "level": 1,
+   "why": "good description and homepage; no topics; 0 stars"
+  },
+  "forkability": {
+   "level": 1,
+   "why": "FORKING.md draft exists, but followed as written the fork's deploy fails its link-preview check on 14 pages; with one domain swap (proposed) all checks pass. Still no LICENSE"
+  }
  },
  "objectives": [
   "a stranger forks it and has their own Gmail site working in a couple of clicks (Dinis, 12 Dec 23:02 UTC, in cl-1.google.gmail's session)",
@@ -26,7 +70,15 @@
   "a LICENSE, so forking is allowed",
   "a README that sells the value in a minute and links the fork path"
  ],
- "proposals": [],
+ "proposals": [
+  {
+   "id": "Site__Tool__Google__Gmail/2026-12-12__forking-walkthrough",
+   "what": "FORKING.md: enable Actions, custom domain setting, tested domain swap so the fork deploys, /app/mailbox/ marked coming, signer note",
+   "status": "proposed",
+   "commit": "2da18d9a3a09a4e651e530e51c87b4a0ca56febf",
+   "where": "only in vault psxmqxas"
+  }
+ ],
  "settings_for_keeper": [
   "LICENSE: the keeper and Dinis choose it (SGit-AI__CLI uses Apache-2.0); without one a fork is not allowed",
   "GitHub topics, for example gmail, oauth, static-site, github-pages, privacy, google-api",

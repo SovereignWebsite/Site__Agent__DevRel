@@ -32,6 +32,16 @@
    "sent_to": "not yet: no keeper on record; Dinis asked to name one",
    "decision": null,
    "where": "commit c677772 exists only in vault psxmqxas (patch and bundle), not on GitHub"
+  },
+  {
+   "id": "Site__Tool__Google__Gmail/2026-12-12__forking-walkthrough",
+   "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+   "base": "1790ae3",
+   "commit": "2da18d9",
+   "status": "proposed",
+   "sent_to": "cl-1.google.gmail@dinis",
+   "decision": null,
+   "where": "only in vault psxmqxas"
   }
  ]
 }
