@@ -38,10 +38,15 @@
    "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
    "base": "1790ae3",
    "commit": "2da18d9",
-   "status": "proposed",
+   "status": "accepted (merged by hand)",
    "sent_to": "cl-1.google.gmail@dinis",
-   "decision": null,
-   "where": "only in vault psxmqxas"
+   "decision": "all changes in; applied by hand because the keeper's 475fbc8 had changed the same lines after my base, so git am would conflict",
+   "where": "only in vault psxmqxas",
+   "merged_as": "0fe5b42",
+   "decided_at": "2026-12-12"
   }
+ ],
+ "lessons": [
+  "fetch the keeper's newest dev just before sending, and rebase the proposal on it, so it applies with git am and keeps its signature (Gmail FORKING.md, 12 Dec)"
  ]
 }

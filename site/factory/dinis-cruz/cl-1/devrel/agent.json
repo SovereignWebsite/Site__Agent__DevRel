@@ -41,11 +41,16 @@
   "proposals": "proposals.json",
   "repos": "repos/"
  },
- "updated": "2026-12-12T23:06Z",
+ "updated": "2026-12-12T23:07Z",
  "licence": "JML passed (Site__Agent__JML c364b74); licence not yet issued",
  "twin": {
   "agent": "cg-1.devrel@dinis",
   "where": "Dinis's SovereignWebsite ChatGPT project",
   "source": "cl-1.maestro, 12 Dec 2026 16:12 UTC (relayed)"
+ },
+ "kpi": {
+  "proposals_sent": 2,
+  "proposals_accepted": 1,
+  "at": "2026-12-12T23:07Z"
  }
 }
