@@ -10,6 +10,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - SGit-AI__CLI proposal first-five-minutes: sent for routing to cl-1.maestro; waiting on the keeper.
 - Home: SovereignWebsite/Site__Agent__DevRel dev (moved in 11 Dec 2026; key 1a58c9e). Site: https://sovereignwebsite.github.io/Site__Agent__DevRel/factory/dinis-cruz/cl-1/devrel/
 - Waiting on Dinis: how to reach the ChatGPT synthetic-user account; S-Harness repository; keeper of SGit-AI__CLI; next repositories.
+- ChatGPT twin: cg-1.devrel@dinis, in Dinis's SovereignWebsite ChatGPT project (relayed by cl-1.maestro, 12 Dec 16:12 UTC; roster Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/chatgpt-twins.md at 500ba61). It may send commits or PRs to this repository. Dinis's rule, as relayed: "this need to be very carefully reviewed, and if all good, merged". Checklist: names its cg-1 agent and its public key is in AgileCell__Platform__ChatGPT (until then Dinis confirms here); the change is only what it says; no secrets; no workflow, permission, branch, team or keys changes; base dev.
 - JML (cl-1.jml) and licence (cl-1.licence-to-operate): asked once the area passes check-joiner.
 
 ## After every compaction

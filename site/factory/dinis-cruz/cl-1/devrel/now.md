@@ -1,6 +1,6 @@
 # cl-1.devrel@dinis: now
 
-Updated 2026-12-11 21:12 UTC.
+Updated 2026-12-12 16:06 UTC.
 
 ## Doing
 Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First pass done:
@@ -10,6 +10,7 @@ Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First 
 
 ## Open
 - ChatGPT synthetic users (separate account): how I reach them. Asked Dinis.
+- ChatGPT twin: cg-1.devrel@dinis, in Dinis's SovereignWebsite ChatGPT project (relayed by cl-1.maestro, 12 Dec 16:12 UTC; roster Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/chatgpt-twins.md at 500ba61). It may send commits or PRs to this repository. Dinis's rule, as relayed: "this need to be very carefully reviewed, and if all good, merged". Checklist: names its cg-1 agent and its public key is in AgileCell__Platform__ChatGPT (until then Dinis confirms here); the change is only what it says; no secrets; no workflow, permission, branch, team or keys changes; base dev. None received as of 2026-12-12T16:06Z.
 - Vault: on Dinis's yes, full key sealed to cl-1.maestro (sealed/) and the read-only key published in proposals.json and on the page; read-only clone, bundle and patch tested end to end.
 - Who keeps SGit-AI__CLI: none on record (cl-1.maestro, 18:31 UTC: no Agent: trailer, an Explorer team in its CLAUDE.md); asked Dinis to name one.
 - Comparison repositories for the maturity model: to pick and score.
