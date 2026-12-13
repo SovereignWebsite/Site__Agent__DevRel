@@ -1,0 +1,2009 @@
+{
+ "schema": "devrel.licence-survey/0.1",
+ "rule": "every repository: Apache-2.0 for code, and a statement that all content we create is CC BY (Dinis, 13 Dec 2026, dinis/2026-12-13T1341Z.md)",
+ "at": "2026-12-13T13:42Z",
+ "how": "GitHub search API, licence as GitHub detects it from the LICENSE file; the CC BY statement is not yet checked per repository",
+ "totals": {
+  "PrompTugal": {
+   "NONE": 119,
+   "Apache-2.0": 22
+  },
+  "SGit-AI": {
+   "Apache-2.0": 72,
+   "NONE": 1
+  },
+  "SovereignWeb-Site": {
+   "NONE": 16
+  },
+  "SovereignWebsite": {
+   "NONE": 253,
+   "Apache-2.0": 5,
+   "NOASSERTION": 3
+  },
+  "owasp-sbot": {
+   "Apache-2.0": 64,
+   "NONE": 1
+  }
+ },
+ "repositories": 556,
+ "with_apache": 163,
+ "without_apache": 393,
+ "missing": {
+  "PrompTugal": [
+   {
+    "repo": "PrompTugal/AgileCell__Data__London",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Governance__Trust",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Media__PrompTugal-Images",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__News__Newsroom",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__Alentejo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__Algarve",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__Centro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__Norte",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Places__PrompTugal",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Platform__Infra",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Sites__Website",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/AgileCell__Video__PrompTugal-News",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Admin__Site",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__ABP",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Accountant",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Analyst",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Backup",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Bulletins",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__ChatGPT",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__ChatGPT__Cyber",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Checker",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Civic",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Conductor",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Correspondent",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Curator",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Customers",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Cyber",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Data",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Designer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Dev",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__DevOps",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Editor",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Events",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Fringe",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Historian",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Homepage",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Images",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Investors",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Journalist",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Library",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Licence-to-Operate",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Live",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Newsroom",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Observability",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Ontologist",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Outreach",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Albufeira",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Alcoutim",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Algarve",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Aljezur",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Aveiro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Beja",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Braga",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Braganca",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Castelo-Branco",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Castro-Marim",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Coimbra",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Evora",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Faro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Guarda",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Lagoa",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Lagos",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Leiria",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Lisboa",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__London",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__London__Strikes",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Loule",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Monchique",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Olhao",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Portalegre",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Portimao",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Porto",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Portugal",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Quarteira",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Santarem",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Sao-Bras-de-Alportel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Setubal",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Silves",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Tavira",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Viana-do-Castelo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Vila-Real",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Vila-Real-de-Santo-Antonio",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Vila-do-Bispo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Place__Viseu",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Programme",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Reader",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Researcher",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Reviewer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Rights",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Search",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Security",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Sherpa",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Signals",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Site",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Social",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Startups",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Swarm",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Synthetic",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Telemetry",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Translator",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Travel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Vault",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Videos",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Weather",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Agent__Website",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__Media__Videos",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__News__Data__London",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__News__Library",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__News__London",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__News__Newsroom",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "PrompTugal/PrompTugal__News__Website",
+    "licence": "NONE",
+    "archived": false
+   }
+  ],
+  "SGit-AI": [
+   {
+    "repo": "SGit-AI/SGit-AI__Website",
+    "licence": "NONE",
+    "archived": false
+   }
+  ],
+  "SovereignWeb-Site": [
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0034__Suno-Video-Analysis",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWeb-Site/Site__Factory",
+    "licence": "NONE",
+    "archived": false
+   }
+  ],
+  "SovereignWebsite": [
+   {
+    "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__App__SGit-iOS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Assistant__Personal-Assistant",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Commerce__One-Catalogue",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Education__Knee-VR",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Lambda__Base",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Lambda__Playwright",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Lambda__Wayback",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Lambda__Web-Fetch",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Marketing__Book",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Observability__Estate",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Platform__ChatGPT",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Platform__Google",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Product__Health-Check",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Product__Industry-Review",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Research__Lab",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Security__Cyber-Essentials",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Service__Web-Archive",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Sites__Showcase",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Studio__Production-Office",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Studio__Workshop",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Tool__Browser-Bridge",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Tool__Gmail",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__ABP-Explainer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Agile-Cells",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Agile-History",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Build-Not-Run",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Data-Centres",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Estate-Debrief",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Higgsfield-Showreel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__How-We-Publish",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Newsreel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__SGit",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Sealed-Secrets",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Session-Refresh",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/AgileCell__Video__Web-Summit-Galaxy",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Agent__Infra",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Agent__Maestro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Artist__Emily-Cruz",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Demo__Pipeline-Demo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Demo__Pipeline-Demo-2",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Hub",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Invest__33n-Ventures",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Redirect__Template__Business__Moving-Van",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__ABP",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__AWS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Accountant",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__AppSec-Threat-Modeling",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Architect",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Art-Director",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Audience-Panel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Audio-Genius",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__BookVault",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Bulletins",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Cartographer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Catalog",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Copywriter",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Counsel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Creative-Director",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Critic__Claude__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Cyber-Essentials",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Data",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Data-Analyst",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Decisions-CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Design",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Design__Claude__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Dev",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__DevOps",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__DevRel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Distribution",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Editor",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__ElevenLabs",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Event-Aide",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Examples",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Factory",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Feedback",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Finance",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__GCP",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Head-of-Production",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Helm",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Higgsfield",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Historian",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Holacracy",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Hub",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__IaC",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Infographic",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Infra",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Instagram",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__JML",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Journalist",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__LLM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Landscape",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Librarian",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Library",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro-Account-Riskmandate-Indy",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__ChatGPT__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__2",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__3",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__5",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Mail",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Migration",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Observability",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Onboarding",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Ontologist",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Outreach",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Personal-Assistant",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Pipeline",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Productions",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__QA",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Reporter",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Researcher",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__ChatGPT__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__2",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__3",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__4",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__5",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__6",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Claude__8",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Router__Mistral__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Security",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Sherpa",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Sites",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Slides",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Social",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__SoundCloud",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Startups",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Stories",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Story-Editor",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Strategy",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Studio",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Studio-Manager",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Suno",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Synthetic-Users",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__UX",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Vault-Keeper",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Visualisation",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__WebGL",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agent__Writer__Claude__1",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Agents",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Artist__Emily-Cruz",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Artist__Grace-Farrell",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Artist__Lee-Elle-Horowitz",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Author__Donna-Freed",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Company__Elevate-Content-Marketing",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Company__Feet-Fables",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Company__Perspace",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Company__TauGuard",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Demo__Pipeline-Demo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Demo__WordPress-Section",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Designer__Sarah-Cruz",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Founder__Kate-Curtis-Evans",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Frameworks__Wardley-Maps",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Google-Maps",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__History__Agile",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__History__Open-Source",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Invest__33n-Ventures",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Invest__Sotavento",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Licences-To-Operate",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Manager__Ben-Fung",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Organisation__Agentics-Foundation__London",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Organisation__Algarve-Evolution",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Organisation__Chiswick-Cheese-Market",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__AWS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Apple",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Buffer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Cloudflare",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Devin",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__GitHub",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Higgsfield",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Instagram",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__LinkedIn",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__NVIDIA",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Odoo",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Openrouter",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Owasp",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Puter",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__SGit",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Semgrep",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Spotify",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Suno",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__Wikipedia",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Platform__YouTube",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Presentations",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Presentations__Dinis-Cruz",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Provider__Mistral",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Reports__BlackHat-EU-2026",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Review",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Services__Agencies",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Services__Catalog",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Services__Domain-Registrars",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Services__Self-Publishing",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Sport__Padel",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Sport__Padel__Dima",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Sport__Padel__Oscar",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Sport__Padel__Richard",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Standards__Cyber-Essentials",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Startups__Agentic-Cells",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Startups__Risk-Mandate",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Startups__Sgit",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Startups__Sovereign-Website",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Startups__The-Cyber-Boardroom",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Talent__South-Beacon",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Template__Business__Moving-Van",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Template__Health-Check",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Template__Industry-Review",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Template__Sport__Padel-Coach",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__CDN",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__CRM",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Car-Buyer",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__DNS",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__GitHub",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Google__Appdata",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Google__Chat",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Google__Contacts",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Google__Drive",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Huggingface__Pybot",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Startup-Grants",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Streaming",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__UK-Driving-Test",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Whois",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/Site__Tool__Wordpress",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Home",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Hub",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Org",
+    "licence": "NOASSERTION",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Site",
+    "licence": "NOASSERTION",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Vault",
+    "licence": "NONE",
+    "archived": false
+   },
+   {
+    "repo": "SovereignWebsite/SovereignWebsite__Website",
+    "licence": "NOASSERTION",
+    "archived": false
+   }
+  ],
+  "owasp-sbot": [
+   {
+    "repo": "owasp-sbot/OSBot-Dev",
+    "licence": "NONE",
+    "archived": false
+   }
+  ]
+ },
+ "root_cause": "none of the 15 seed templates in SovereignWebsite__IaC (seed/) has a LICENSE, so every repository org-apply creates is born without one"
+}

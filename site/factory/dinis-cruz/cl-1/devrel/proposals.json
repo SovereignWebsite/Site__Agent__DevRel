@@ -44,6 +44,16 @@
    "where": "only in vault psxmqxas",
    "merged_as": "0fe5b42",
    "decided_at": "2026-12-12"
+  },
+  {
+   "id": "SovereignWebsite__IaC/2026-12-13__licences-in-every-seed",
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "base": "0646cc9",
+   "commit": "5fea6c1",
+   "status": "proposed",
+   "sent_to": "cl-1.infra@dinis (copy cl-1.maestro@dinis)",
+   "decision": null,
+   "where": "only in vault psxmqxas"
   }
  ],
  "lessons": [

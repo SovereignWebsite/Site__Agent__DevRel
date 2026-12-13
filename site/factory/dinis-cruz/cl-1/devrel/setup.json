@@ -22,6 +22,11 @@
    "event": "d101ffeb-322c-45ee-8af7-1a0d20b6da16",
    "at": "2026-12-11T18:18:06Z",
    "gist": "KPI is adoption of our repositories; maturity model with JSON and comparison; start with my own repository; synthetic users via a separate ChatGPT account; proposals as signed diffs in a public vault, sent to keepers who merge; a page per repository on my site"
+  },
+  {
+   "file": "dinis/2026-12-13T1341Z.md",
+   "at": "2026-12-13 about 13:41 UTC",
+   "gist": "every repository: Apache 2.0, and a mention that all content we create is CC BY"
   }
  ],
  "start_prompt": "site/factory/dinis-cruz/cl-1/devrel/start-prompt.md",
@@ -106,7 +111,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T21:12Z",
+ "updated_at": "2026-12-13T13:42Z",
  "vaults": [
   {
    "id": "psxmqxas",
