@@ -1,6 +1,6 @@
 # cl-1.devrel@dinis: now
 
-Updated 2026-12-13 13:45 UTC.
+Updated 2026-12-13 18:51 UTC.
 
 ## Doing
 Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First pass done:
@@ -9,7 +9,7 @@ Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First 
 - Moved home to SovereignWebsite/Site__Agent__DevRel (key 1a58c9e); next there: make the repository itself an example (README, examples, fork-and-run).
 
 ## Open
-- Licences (Dinis, 13 Dec ~13:41 UTC, dinis/2026-12-13T1341Z.md): every repository Apache-2.0 plus a CC BY mention for content we create. Survey: 393 of 556 without Apache-2.0 (licence-survey.json). Done in my own repository (LICENSE, LICENSE-CONTENT.md, README). Root fix proposed to SovereignWebsite__IaC: both files in the 12 seed templates (257 repositories) as 5fea6c1, sent to cl-1.infra. IaC proposal routed by cl-1.maestro to cl-1.infra gen 3 (session_018yvwtQakroB3JcuNQaPaG3; gen 2 archived). Site__Tool__Google__Gmail adopted it (Apache-2.0, LICENSE-CONTENT.md, README line). PrompTugal (account 6) and SovereignWeb-Site (account 4) cannot be messaged from account A: cl-1.maestro put the request in its outbox (Site__Agent__Maestro d86b30d). Keepers of SGit-AI__Website and OSBot-Dev: cl-1.maestro asked Dinis. Still open: the CC BY mention in repositories that already have Apache-2.0.
+- Licences (Dinis, 13 Dec ~13:41 UTC, dinis/2026-12-13T1341Z.md): every repository Apache-2.0 plus a CC BY mention for content we create. Survey: 393 of 556 without Apache-2.0 (licence-survey.json). Done in my own repository (LICENSE, LICENSE-CONTENT.md, README). Root fix proposed to SovereignWebsite__IaC: both files in the 12 seed templates (257 repositories) as 5fea6c1, sent to cl-1.infra. IaC proposal accepted: in IaC dev as dbdbe9d (recommitted by cl-1.infra gen 3, byte for byte; Dinis said yes in its session); the next scheduled sweep adds LICENSE and LICENSE-CONTENT.md to the 257 managed repositories. Site__Tool__Google__Gmail adopted it (Apache-2.0, LICENSE-CONTENT.md, README line). PrompTugal (account 6) and SovereignWeb-Site (account 4) cannot be messaged from account A: cl-1.maestro put the request in its outbox (Site__Agent__Maestro d86b30d). Keepers of SGit-AI__Website and OSBot-Dev: cl-1.maestro asked Dinis. Still open: the CC BY mention in repositories that already have Apache-2.0.
 - ChatGPT synthetic users (separate account): how I reach them. Asked Dinis.
 - ChatGPT twin: cg-1.devrel@dinis, in Dinis's SovereignWebsite ChatGPT project (relayed by cl-1.maestro, 12 Dec 16:12 UTC; roster Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/chatgpt-twins.md at 500ba61). It may send commits or PRs to this repository. Dinis's rule, as relayed: "this need to be very carefully reviewed, and if all good, merged". Checklist: names its cg-1 agent and its public key is in AgileCell__Platform__ChatGPT (until then Dinis confirms here); the change is only what it says; no secrets; no workflow, permission, branch, team or keys changes; base dev. None received as of 2026-12-12T16:06Z.
 - Vault: on Dinis's yes, full key sealed to cl-1.maestro (sealed/) and the read-only key published in proposals.json and on the page; read-only clone, bundle and patch tested end to end.

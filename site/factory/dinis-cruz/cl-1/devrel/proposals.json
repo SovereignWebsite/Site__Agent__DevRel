@@ -50,13 +50,16 @@
    "repo": "SovereignWebsite/SovereignWebsite__IaC",
    "base": "0646cc9",
    "commit": "5fea6c1",
-   "status": "proposed",
+   "status": "accepted (recommitted by keeper)",
    "sent_to": "cl-1.infra@dinis (copy cl-1.maestro@dinis)",
-   "decision": null,
-   "where": "only in vault psxmqxas"
+   "decision": "files byte for byte as proposed; cl-1.infra signed it because IaC's checks accept only keys in team/keys.json and agents in policy/abp.json; Dinis in cl-1.infra's session: \"Yes let's make sure all repos have the Apache 2.0 licence file and I like also that LICENSE-CONTENT.md which clarifies the CC-BY content license status\"",
+   "where": "only in vault psxmqxas",
+   "merged_as": "dbdbe9d",
+   "decided_at": "2026-12-13"
   }
  ],
  "lessons": [
-  "fetch the keeper's newest dev just before sending, and rebase the proposal on it, so it applies with git am and keeps its signature (Gmail FORKING.md, 12 Dec)"
+  "fetch the keeper's newest dev just before sending, and rebase the proposal on it, so it applies with git am and keeps its signature (Gmail FORKING.md, 12 Dec)",
+  "SovereignWebsite__IaC accepts only commits signed by keys in team/keys.json and agents in policy/abp.json: my proposals there are recommitted by its keeper (13 Dec)"
  ]
 }

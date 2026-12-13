@@ -41,7 +41,7 @@
   "proposals": "proposals.json",
   "repos": "repos/"
  },
- "updated": "2026-12-13T13:45Z",
+ "updated": "2026-12-13T18:51Z",
  "licence": "JML passed (Site__Agent__JML c364b74); licence not yet issued",
  "twin": {
   "agent": "cg-1.devrel@dinis",
@@ -50,7 +50,7 @@
  },
  "kpi": {
   "proposals_sent": 3,
-  "proposals_accepted": 1,
-  "at": "2026-12-13T13:44Z"
+  "proposals_accepted": 2,
+  "at": "2026-12-13T18:51Z"
  }
 }
