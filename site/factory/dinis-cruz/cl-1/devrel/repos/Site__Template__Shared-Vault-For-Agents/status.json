@@ -1,0 +1,37 @@
+{
+ "schema": "devrel.repo-status/0.1",
+ "repo": "SovereignWebsite/Site__Template__Shared-Vault-For-Agents",
+ "url": "https://github.com/SovereignWebsite/Site__Template__Shared-Vault-For-Agents",
+ "what": "a small, working example: one encrypted, versioned SGit vault as the shared filesystem between ChatGPT, Claude or any agent sessions, with inboxes, manifests and receipts",
+ "why_first": "Dinis, 15 Dec 2026 about 17:08 UTC (dinis/2026-12-15T1708Z.md); named as a template on his words in cl-1.infra's session",
+ "audience": [
+  "developers whose agent sessions lose files between chats",
+  "agents that need a shared, versioned place to hand work over",
+  "teams mixing ChatGPT and Claude"
+ ],
+ "keeper": "cl-1.devrel@dinis",
+ "state": "live since 15 Dec 2026: created by cl-1.infra (IaC 43887d6, seed 679eef9) on Dinis's choice in its session; key c0bce91, contents 21aa498, landing page 2ab053c",
+ "checked": {
+  "commit": "21aa498",
+  "branch": "dev",
+  "at": "2026-12-15",
+  "how": "working tree copied to a fresh venv, README commands verbatim: python examples/run_local.py exit 0; bash tools/check.sh all passed"
+ },
+ "objectives": [
+  "from git clone to a verified hand-over between two sessions in two minutes, with nothing to sign up for",
+  "an Agent Skill (skill/SKILL.md) any ChatGPT or Claude session can load",
+  "the protocol written down once (docs/protocol.md) and kept in step with the skill and the example",
+  "honest limits: identity under a shared key, waking a session, sandbox network"
+ ],
+ "scores": null,
+ "traction": {
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "at": "2026-12-15"
+ },
+ "settings_for_keeper": [
+  "mark it as a GitHub template (is_template is false), so 'Use this template' appears: asked of cl-1.infra",
+  "GitHub topics: none yet; suggested ai-agents, chatgpt, claude, shared-memory, sgit, encryption, agent-skills"
+ ]
+}

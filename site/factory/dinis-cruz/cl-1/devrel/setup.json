@@ -62,6 +62,14 @@
    "access": "read",
    "push_needed": false,
    "checked": "d3ffa9fff2dface869feffcf3b8fcae0c2c2db7d"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Shared-Vault-For-Agents",
+   "branch": "dev",
+   "role": "keeper: the shared-vault example on Dinis's words",
+   "access": "push",
+   "push_needed": true,
+   "checked": "2ab053c"
   }
  ],
  "key": {
@@ -116,7 +124,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-15T17:14Z",
+ "updated_at": "2026-12-15T17:37Z",
  "vaults": [
   {
    "id": "psxmqxas",

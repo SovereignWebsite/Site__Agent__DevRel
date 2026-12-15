@@ -41,7 +41,7 @@
   "proposals": "proposals.json",
   "repos": "repos/"
  },
- "updated": "2026-12-15T17:14Z",
+ "updated": "2026-12-15T17:37Z",
  "licence": "JML passed (Site__Agent__JML c364b74); licence not yet issued",
  "twin": {
   "agent": "cg-1.devrel@dinis",
@@ -52,5 +52,8 @@
   "proposals_sent": 3,
   "proposals_accepted": 2,
   "at": "2026-12-13T18:51Z"
- }
+ },
+ "keeps": [
+  "SovereignWebsite/Site__Template__Shared-Vault-For-Agents"
+ ]
 }
